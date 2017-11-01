@@ -13,9 +13,9 @@ Note: on each tick() every object should print to console
 Todos:
 1. Clean up code
 
-a. Comments in every file, every method, every class
-b. Alani will do the paint method stuff
-c. Clean up the UML diagram
+    a. Comments in every file, every method, every class
+    b. Alani will do the paint method stuff
+    c. Clean up the UML diagram
 
 2. Have fish chase the mouse instead of be always on top of it
 3. Positioning of Trash and Food objects on screen
