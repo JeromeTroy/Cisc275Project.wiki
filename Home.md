@@ -19,6 +19,9 @@ Todos:
 
     c. Clean up the UML diagram
 
+    d. Merge or get rid of all unused branches
+
+
 2. Have fish chase the mouse instead of be always on top of it
 3. Positioning of Trash and Food objects on screen
 4. Looping of the map background image
