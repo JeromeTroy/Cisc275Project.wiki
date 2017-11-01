@@ -1,3 +1,5 @@
+
+***
 Welcome to the Cisc275Project wiki!
 
 alpha:
@@ -10,6 +12,7 @@ Note: on each tick() every object should print to console
 
 Todos:
 1. Clean up code
+
 a. Comments in every file, every method, every class
 b. Alani will do the paint method stuff
 c. Clean up the UML diagram
